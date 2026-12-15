@@ -1,0 +1,1750 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\C Training\\code\\TeaTimeDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\dbinitializer\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\dbinitializer\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\dbinitializer\\idbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\dbinitializer\\idbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\irepository\\iorderdetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\irepository\\iorderdetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\identity\\pages\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\admin\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\admin\\controllers\\storecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\admin\\controllers\\storecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\admin\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\customer\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\customer\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\customer\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\customer\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\customer\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\customer\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\customer\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\customer\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\customer\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\customer\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\admin\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\admin\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\admin\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\admin\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\wwwroot\\js\\order.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\wwwroot\\js\\order.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{794EAC36-8542-4B8E-9D74-916BACE9C6F8}|TeaTimeDemo.Utility\\TeaTimeDemo.Utility.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.utility\\sd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{794EAC36-8542-4B8E-9D74-916BACE9C6F8}|TeaTimeDemo.Utility\\TeaTimeDemo.Utility.csproj|solutionrelative:teatimedemo.utility\\sd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\admin\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\admin\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\admin\\views\\order\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\admin\\views\\order\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\wwwroot\\js\\product.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\wwwroot\\js\\product.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.models\\viewmodels\\ordervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|solutionrelative:teatimedemo.models\\viewmodels\\ordervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\orderheaderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\orderheaderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\irepository\\iorderheaderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\irepository\\iorderheaderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\irepository\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\irepository\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\customer\\views\\cart\\orderconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\customer\\views\\cart\\orderconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\customer\\views\\cart\\summary.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\customer\\views\\cart\\summary.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\customer\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\customer\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.models\\viewmodels\\shoppingcartvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|solutionrelative:teatimedemo.models\\viewmodels\\shoppingcartvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\orderdetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\orderdetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\migrations\\20261209135402_addorderheaderanddetailtodb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\migrations\\20261209135402_addorderheaderanddetailtodb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|solutionrelative:teatimedemo.models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.models\\orderheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|solutionrelative:teatimedemo.models\\orderheader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.models\\store.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|solutionrelative:teatimedemo.models\\store.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.models\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|solutionrelative:teatimedemo.models\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|solutionrelative:teatimedemo.models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.models\\viewmodels\\productvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|solutionrelative:teatimedemo.models\\viewmodels\\productvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\irepository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\irepository\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\views\\shared\\_notification.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\views\\shared\\_notification.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\applicationuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\applicationuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\irepository\\iapplicationuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\irepository\\iapplicationuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\irepository\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\irepository\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\irepository\\ishoppingcartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\irepository\\ishoppingcartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\shoppingcartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\shoppingcartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|solutionrelative:teatimedemo.models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\wwwroot\\js\\store.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\wwwroot\\js\\store.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\admin\\views\\store\\upsert.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\admin\\views\\store\\upsert.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\admin\\views\\store\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\admin\\views\\store\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\admin\\views\\store\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\admin\\views\\store\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\storerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\storerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\irepository\\istorerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\irepository\\istorerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\identity\\pages\\account\\manage\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\identity\\pages\\account\\manage\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\identity\\pages\\account\\manage\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\identity\\pages\\account\\manage\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\migrations\\20261209050446_updatenametobestringapplicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\migrations\\20261209050446_updatenametobestringapplicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\migrations\\20261209050446_updatenametobestringapplicationuser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\migrations\\20261209050446_updatenametobestringapplicationuser.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\migrations\\20261204092442_extendidentutyuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\migrations\\20261204092442_extendidentutyuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\migrations\\20261204082319_addidentitytable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\migrations\\20261204082319_addidentitytable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\migrations\\20261204091543_addidentitytables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\migrations\\20261204091543_addidentitytables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\migrations\\20261128082035_addcategorytodbandseedtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\migrations\\20261128082035_addcategorytodbandseedtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\teatimedemo.dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\teatimedemo.dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\admin\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\identity\\pages\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\identity\\pages\\account\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\customer\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\customer\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\identity\\pages\\account\\manage\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\identity\\pages\\account\\manage\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\data\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\admin\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\admin\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{794EAC36-8542-4B8E-9D74-916BACE9C6F8}|TeaTimeDemo.Utility\\TeaTimeDemo.Utility.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.utility\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{794EAC36-8542-4B8E-9D74-916BACE9C6F8}|TeaTimeDemo.Utility\\TeaTimeDemo.Utility.csproj|solutionrelative:teatimedemo.utility\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|solutionrelative:teatimedemo.models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{34E0A03A-7E4C-427A-92E6-F3ED2CCA72A1}|TeaTimeDemo.Models\\TeaTimeDemo.Models.csproj|solutionrelative:teatimedemo.models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\irepository\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\irepository\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\migrations\\20261202051259_addproductstodb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\migrations\\20261202051259_addproductstodb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\views\\shared\\_loginpartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\admin\\views\\product\\upsert.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\areas\\admin\\views\\product\\upsert.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\ad0f0da2e59140a714673b51dde92a62753f395b638566d149232547e9b3cf53\\Details_cshtml.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\migrations\\20261209064908_addstorerecords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\migrations\\20261209064908_addstorerecords.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\migrations\\20261209054651_addstoretable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\migrations\\20261209054651_addstoretable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\migrations\\20261209085521_addshoppingcarttodb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\migrations\\20261209085521_addshoppingcarttodb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\migrations\\20261209072043_addstoretouser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\migrations\\20261209072043_addstoretouser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 330,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.Production.json",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\appsettings.Production.json",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\appsettings.Production.json",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\appsettings.Production.json",
+              "RelativeToolTip": "TeaTimeDemo\\appsettings.Production.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-15T08:52:18.171Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IOrderDetailRepository.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IOrderDetailRepository.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IOrderDetailRepository.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IOrderDetailRepository.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IOrderDetailRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T08:14:54.063Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Program.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Program.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Program.cs",
+              "RelativeToolTip": "TeaTimeDemo\\Program.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T07:03:56.006Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Properties\\launchSettings.json",
+              "RelativeToolTip": "TeaTimeDemo\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-15T06:24:47.72Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\appsettings.json",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\appsettings.json",
+              "RelativeToolTip": "TeaTimeDemo\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-04T07:16:53.994Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\appsettings.Development.json",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\appsettings.Development.json",
+              "RelativeToolTip": "TeaTimeDemo\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-15T08:49:42.661Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\DbInitializer\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\DbInitializer\\DbInitializer.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\DbInitializer\\DbInitializer.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\DbInitializer\\DbInitializer.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAMwCcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T07:44:22.499Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Register.cshtml.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
+              "ViewState": "AgIAANoAAAAAAAAAAAAwwNQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:40:47.704Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAAGoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T09:28:34.356Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IDbInitializer.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\DbInitializer\\IDbInitializer.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\DbInitializer\\IDbInitializer.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\DbInitializer\\IDbInitializer.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\DbInitializer\\IDbInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T07:45:19.185Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Admin\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T07:12:15.935Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StoreController.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Controllers\\StoreController.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Controllers\\StoreController.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Controllers\\StoreController.cs",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Admin\\Controllers\\StoreController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T05:57:52.655Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:43:01.862Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Customer\\Views\\Home\\Index.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Customer\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T09:28:06.857Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Customer\\Views\\Home\\Details.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Customer\\Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T07:29:32.374Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAC4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T07:43:05.539Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Admin\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T02:41:51.437Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Customer\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Customer\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T09:18:23.069Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Customer\\Controllers\\CartController.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Controllers\\CartController.cs",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Customer\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCcAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T09:56:16.674Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Customer\\Controllers\\HomeController.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Customer\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwDcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:18:08.418Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Delete.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Delete.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Delete.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T09:17:52.068Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "order.js",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\wwwroot\\js\\order.js",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\wwwroot\\js\\order.js",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\wwwroot\\js\\order.js",
+              "RelativeToolTip": "TeaTimeDemo\\wwwroot\\js\\order.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-11T07:18:34.371Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SD.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Utility\\SD.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.Utility\\SD.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Utility\\SD.cs",
+              "RelativeToolTip": "TeaTimeDemo.Utility\\SD.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T05:33:46.499Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IUnitOfWork.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IUnitOfWork.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IUnitOfWork.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T05:41:40.016Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "product.js",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\wwwroot\\js\\product.js",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\wwwroot\\js\\product.js",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\wwwroot\\js\\product.js",
+              "RelativeToolTip": "TeaTimeDemo\\wwwroot\\js\\product.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-09T07:03:00.949Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Admin\\Views\\Order\\Index.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAACUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T07:16:39.049Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Edit.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Edit.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Edit.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T09:17:53.919Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\UnitOfWork.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\UnitOfWork.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Repository\\UnitOfWork.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAiwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T07:16:26.991Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Order\\Details.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Order\\Details.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Order\\Details.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Admin\\Views\\Order\\Details.cshtml",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAJ0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T08:11:48.706Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OrderVM.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\ViewModels\\OrderVM.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.Models\\ViewModels\\OrderVM.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\ViewModels\\OrderVM.cs",
+              "RelativeToolTip": "TeaTimeDemo.Models\\ViewModels\\OrderVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T07:15:05.765Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "OrderHeaderRepository.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\OrderHeaderRepository.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\OrderHeaderRepository.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\OrderHeaderRepository.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Repository\\OrderHeaderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T09:04:38.305Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IOrderHeaderRepository.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IOrderHeaderRepository.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IOrderHeaderRepository.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IOrderHeaderRepository.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IOrderHeaderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T09:02:22.009Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Summary.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\Cart\\Summary.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Customer\\Views\\Cart\\Summary.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\Cart\\Summary.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Customer\\Views\\Cart\\Summary.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T13:22:50.595Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "OrderConfirmation.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\Cart\\OrderConfirmation.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Customer\\Views\\Cart\\OrderConfirmation.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\Cart\\OrderConfirmation.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Customer\\Views\\Cart\\OrderConfirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-10T12:44:56.061Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "OrderDetailRepository.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\OrderDetailRepository.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\OrderDetailRepository.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\OrderDetailRepository.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Repository\\OrderDetailRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T09:03:17.393Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Customer\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Customer\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAADsAAAAAAAAAAAAewEwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T09:58:00.831Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ShoppingCartVM.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\ViewModels\\ShoppingCartVM.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.Models\\ViewModels\\ShoppingCartVM.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\ViewModels\\ShoppingCartVM.cs",
+              "RelativeToolTip": "TeaTimeDemo.Models\\ViewModels\\ShoppingCartVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T10:18:24.813Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20261209135402_addOrderHeaderAndDetailToDb.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209135402_addOrderHeaderAndDetailToDb.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261209135402_addOrderHeaderAndDetailToDb.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209135402_addOrderHeaderAndDetailToDb.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Migrations\\20261209135402_addOrderHeaderAndDetailToDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T13:54:02.874Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "OrderHeader.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\OrderHeader.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.Models\\OrderHeader.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\OrderHeader.cs",
+              "RelativeToolTip": "TeaTimeDemo.Models\\OrderHeader.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T13:36:14.105Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.Models\\OrderDetail.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\OrderDetail.cs",
+              "RelativeToolTip": "TeaTimeDemo.Models\\OrderDetail.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T13:51:23.386Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ProductVM.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\ViewModels\\ProductVM.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.Models\\ViewModels\\ProductVM.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\ViewModels\\ProductVM.cs",
+              "RelativeToolTip": "TeaTimeDemo.Models\\ViewModels\\ProductVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:19:24.768Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\Product.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.Models\\Product.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\Product.cs",
+              "RelativeToolTip": "TeaTimeDemo.Models\\Product.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAswCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:19:30.634Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T06:35:01.024Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ShoppingCart.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\ShoppingCart.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.Models\\ShoppingCart.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\ShoppingCart.cs",
+              "RelativeToolTip": "TeaTimeDemo.Models\\ShoppingCart.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T08:28:28.718Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Store.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\Store.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.Models\\Store.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\Store.cs",
+              "RelativeToolTip": "TeaTimeDemo.Models\\Store.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T05:42:56.225Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\Repository.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\Repository.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\Repository.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Repository\\Repository.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAowDYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:19:20.052Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "_Notification.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Views\\Shared\\_Notification.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Views\\Shared\\_Notification.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Views\\Shared\\_Notification.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Views\\Shared\\_Notification.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T09:47:59.449Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IRepository.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IRepository.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IRepository.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T10:19:15.773Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "IApplicationUserRepository.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IApplicationUserRepository.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IApplicationUserRepository.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IApplicationUserRepository.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IApplicationUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T09:03:42.379Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ApplicationUserRepository.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\ApplicationUserRepository.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\ApplicationUserRepository.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\ApplicationUserRepository.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Repository\\ApplicationUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T09:05:02.921Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IShoppingCartRepository.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IShoppingCartRepository.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IShoppingCartRepository.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IShoppingCartRepository.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IShoppingCartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T08:57:45.232Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "ShoppingCartRepository.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\ShoppingCartRepository.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\ShoppingCartRepository.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\ShoppingCartRepository.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Repository\\ShoppingCartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T08:56:39.871Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\CategoryRepository.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\CategoryRepository.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Repository\\CategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:19:15.751Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\ICategoryRepository.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\ICategoryRepository.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:19:08.885Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "20261209085521_addShoppingCartToDb.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209085521_addShoppingCartToDb.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261209085521_addShoppingCartToDb.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209085521_addShoppingCartToDb.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Migrations\\20261209085521_addShoppingCartToDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T08:55:21.963Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.Models\\ApplicationUser.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\ApplicationUser.cs",
+              "RelativeToolTip": "TeaTimeDemo.Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:36:15.192Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "20261209072043_addStoreToUser.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209072043_addStoreToUser.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261209072043_addStoreToUser.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209072043_addStoreToUser.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Migrations\\20261209072043_addStoreToUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T07:20:43.502Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Upsert.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Store\\Upsert.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Store\\Upsert.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Store\\Upsert.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Admin\\Views\\Store\\Upsert.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T06:14:58.036Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Store\\Delete.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Store\\Delete.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Store\\Delete.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Admin\\Views\\Store\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T06:52:59.565Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "store.js",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\wwwroot\\js\\store.js",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\wwwroot\\js\\store.js",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\wwwroot\\js\\store.js",
+              "RelativeToolTip": "TeaTimeDemo\\wwwroot\\js\\store.js",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwDcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-09T06:43:32.067Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Store\\Index.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Store\\Index.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Store\\Index.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Admin\\Views\\Store\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T06:13:04.34Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "20261209064908_addStoreRecords.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209064908_addStoreRecords.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261209064908_addStoreRecords.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209064908_addStoreRecords.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Migrations\\20261209064908_addStoreRecords.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T06:49:08.844Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "StoreRepository.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\StoreRepository.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\StoreRepository.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\StoreRepository.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Repository\\StoreRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T05:51:25.264Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IStoreRepository.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IStoreRepository.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IStoreRepository.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IStoreRepository.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IStoreRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T05:53:51.454Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T09:17:58.416Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "20261209054651_addStoreTable.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209054651_addStoreTable.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261209054651_addStoreTable.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209054651_addStoreTable.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Migrations\\20261209054651_addStoreTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T05:46:51.476Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T05:24:44.313Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "20261209050446_UpdateNameToBeStringApplicationUser.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209050446_UpdateNameToBeStringApplicationUser.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261209050446_UpdateNameToBeStringApplicationUser.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209050446_UpdateNameToBeStringApplicationUser.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Migrations\\20261209050446_UpdateNameToBeStringApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T05:04:46.214Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_ViewStart.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_ViewStart.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T05:23:45.364Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "20261204092442_ExtendIdentutyUser.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261204092442_ExtendIdentutyUser.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261204092442_ExtendIdentutyUser.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261204092442_ExtendIdentutyUser.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Migrations\\20261204092442_ExtendIdentutyUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:24:43.011Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "20261204082319_addIdentityTable.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261204082319_addIdentityTable.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261204082319_addIdentityTable.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261204082319_addIdentityTable.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Migrations\\20261204082319_addIdentityTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T08:23:20.081Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "20261209050446_UpdateNameToBeStringApplicationUser.Designer.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209050446_UpdateNameToBeStringApplicationUser.Designer.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261209050446_UpdateNameToBeStringApplicationUser.Designer.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209050446_UpdateNameToBeStringApplicationUser.Designer.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Migrations\\20261209050446_UpdateNameToBeStringApplicationUser.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T05:06:58.919Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "20261204091543_addIdentityTables.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261204091543_addIdentityTables.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261204091543_addIdentityTables.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261204091543_addIdentityTables.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Migrations\\20261204091543_addIdentityTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:15:43.851Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "20261128082035_AddCategoryToDbAndSeedTable.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261128082035_AddCategoryToDbAndSeedTable.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261128082035_AddCategoryToDbAndSeedTable.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261128082035_AddCategoryToDbAndSeedTable.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Migrations\\20261128082035_AddCategoryToDbAndSeedTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:18:56.288Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T09:17:54.973Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "TeaTimeDemo.DataAccess",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-04T08:38:45.923Z",
+              "OwnerCaption": "TeaTimeDemo.DataAccess"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAALgBAAAAAAAAAAAgwM4BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:19:05.667Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T02:48:55.554Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T02:23:45.664Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Views\\_ViewImports.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T09:18:44.13Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T02:11:30.178Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T09:18:01.941Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Customer\\Views\\_ViewImports.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Customer\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T09:18:11.738Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_ViewImports.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_ViewImports.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T02:23:47.876Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T09:18:04.486Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T02:22:37.722Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Data\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Data\\ApplicationUser.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Data\\ApplicationUser.cs",
+              "RelativeToolTip": "TeaTimeDemo\\Data\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T06:39:00.24Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "_ManageNav.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T06:59:57.576Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T05:17:55.742Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "EmailSender.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Utility\\EmailSender.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.Utility\\EmailSender.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Utility\\EmailSender.cs",
+              "RelativeToolTip": "TeaTimeDemo.Utility\\EmailSender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T05:41:56.673Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "Category.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\Category.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.Models\\Category.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\Category.cs",
+              "RelativeToolTip": "TeaTimeDemo.Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:19:28.079Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.Models\\ErrorViewModel.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "TeaTimeDemo.Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:19:29.848Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\ProductRepository.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\ProductRepository.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Repository\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:19:17.982Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IProductRepository.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IProductRepository.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:19:10.978Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "20261202051259_addProductsToDb.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261202051259_addProductsToDb.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261202051259_addProductsToDb.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261202051259_addProductsToDb.cs",
+              "RelativeToolTip": "TeaTimeDemo.DataAccess\\Migrations\\20261202051259_addProductsToDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:18:59.754Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "Category.cs",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Category.cs",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Category.cs",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Category.cs",
+              "RelativeToolTip": "TeaTimeDemo\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:18:48.098Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Views\\_ViewStart.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T09:18:45.954Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T09:18:42.739Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "_LoginPartial.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Views\\Shared\\_LoginPartial.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Views\\Shared\\_LoginPartial.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Views\\Shared\\_LoginPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T08:16:16.993Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "Upsert.cshtml",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Product\\Upsert.cshtml",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Product\\Upsert.cshtml",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Product\\Upsert.cshtml",
+              "RelativeToolTip": "TeaTimeDemo\\Areas\\Admin\\Views\\Product\\Upsert.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T09:18:00.638Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "Details_cshtml.g.cs",
+              "DocumentMoniker": "C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\ad0f0da2e59140a714673b51dde92a62753f395b638566d149232547e9b3cf53\\Details_cshtml.g.cs",
+              "ToolTip": "C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\ad0f0da2e59140a714673b51dde92a62753f395b638566d149232547e9b3cf53\\Details_cshtml.g.cs [Read Only]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T07:29:30.601Z",
+              "EditorCaption": " [Read Only]",
+              "OwnerCaption": "Details_cshtml.g.cs"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 70,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

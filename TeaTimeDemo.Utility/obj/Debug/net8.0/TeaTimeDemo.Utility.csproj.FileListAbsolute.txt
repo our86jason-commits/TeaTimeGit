@@ -1,0 +1,13 @@
+E:\C Training\code\TeaTimeDemo\TeaTimeDemo.Utility\bin\Debug\net8.0\TeaTimeDemo.Utility.deps.json
+E:\C Training\code\TeaTimeDemo\TeaTimeDemo.Utility\bin\Debug\net8.0\TeaTimeDemo.Utility.dll
+E:\C Training\code\TeaTimeDemo\TeaTimeDemo.Utility\bin\Debug\net8.0\TeaTimeDemo.Utility.pdb
+E:\C Training\code\TeaTimeDemo\TeaTimeDemo.Utility\obj\Debug\net8.0\TeaTimeDemo.Utility.GeneratedMSBuildEditorConfig.editorconfig
+E:\C Training\code\TeaTimeDemo\TeaTimeDemo.Utility\obj\Debug\net8.0\TeaTimeDemo.Utility.AssemblyInfoInputs.cache
+E:\C Training\code\TeaTimeDemo\TeaTimeDemo.Utility\obj\Debug\net8.0\TeaTimeDemo.Utility.AssemblyInfo.cs
+E:\C Training\code\TeaTimeDemo\TeaTimeDemo.Utility\obj\Debug\net8.0\TeaTimeDemo.Utility.csproj.CoreCompileInputs.cache
+E:\C Training\code\TeaTimeDemo\TeaTimeDemo.Utility\obj\Debug\net8.0\TeaTimeDemo.Utility.dll
+E:\C Training\code\TeaTimeDemo\TeaTimeDemo.Utility\obj\Debug\net8.0\refint\TeaTimeDemo.Utility.dll
+E:\C Training\code\TeaTimeDemo\TeaTimeDemo.Utility\obj\Debug\net8.0\TeaTimeDemo.Utility.pdb
+E:\C Training\code\TeaTimeDemo\TeaTimeDemo.Utility\obj\Debug\net8.0\ref\TeaTimeDemo.Utility.dll
+E:\C Training\code\TeaTimeDemo\TeaTimeDemo.Utility\obj\Debug\net8.0\TeaTimeD.20C313B3.Up2Date
+E:\C Training\code\TeaTimeDemo\TeaTimeDemo.Utility\obj\Debug\net8.0\TeaTimeDemo.Utility.csproj.AssemblyReference.cache

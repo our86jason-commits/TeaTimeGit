@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TeaTimeDemo.DataAccess/TeaTimeDemo.DataAccess.csproj" Id="e29b0c19-eb62-4ce3-927b-1ad30014b902" />
+  <Project Path="TeaTimeDemo.Models/TeaTimeDemo.Models.csproj" Id="34e0a03a-7e4c-427a-92e6-f3ed2cca72a1" />
+  <Project Path="TeaTimeDemo.Utility/TeaTimeDemo.Utility.csproj" Id="794eac36-8542-4b8e-9d74-916bace9c6f8" />
+  <Project Path="TeaTimeDemo/TeaTimeDemo.csproj" />
+</Solution>
