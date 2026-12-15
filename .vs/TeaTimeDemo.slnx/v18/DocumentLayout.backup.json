@@ -7,6 +7,10 @@
       "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\irepository\\iorderdetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\irepository\\iorderdetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
@@ -29,10 +33,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\irepository\\iorderdetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\irepository\\iorderdetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -413,8 +413,16 @@
       "DocumentGroups": [
         {
           "DockedWidth": 330,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -431,7 +439,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 1,
               "Title": "IOrderDetailRepository.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IOrderDetailRepository.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IOrderDetailRepository.cs",
@@ -440,11 +448,12 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T08:14:54.063Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Program.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Program.cs",
@@ -457,7 +466,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "launchSettings.json",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Properties\\launchSettings.json",
@@ -470,7 +479,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "appsettings.json",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\appsettings.json",
               "RelativeDocumentMoniker": "TeaTimeDemo\\appsettings.json",
@@ -483,7 +492,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\appsettings.Development.json",
               "RelativeDocumentMoniker": "TeaTimeDemo\\appsettings.Development.json",
@@ -496,7 +505,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "DbInitializer.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\DbInitializer\\DbInitializer.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\DbInitializer\\DbInitializer.cs",
@@ -535,7 +544,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "IDbInitializer.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\DbInitializer\\IDbInitializer.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\DbInitializer\\IDbInitializer.cs",
