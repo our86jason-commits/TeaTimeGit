@@ -11,3 +11,4 @@ E:\C Training\code\TeaTimeDemo\TeaTimeDemo.Models\obj\Debug\net8.0\TeaTimeDemo.M
 E:\C Training\code\TeaTimeDemo\TeaTimeDemo.Models\obj\Debug\net8.0\ref\TeaTimeDemo.Models.dll
 E:\C Training\code\TeaTimeDemo\TeaTimeDemo.Models\obj\Debug\net8.0\TeaTimeD.7969918D.Up2Date
 E:\C Training\code\TeaTimeDemo\TeaTimeDemo.Models\obj\Debug\net8.0\TeaTimeDemo.Models.csproj.AssemblyReference.cache
+E:\C Training\code\TeaTimeDemo\TeaTimeDemo.Models\obj\Debug\net8.0\TeaTimeDemo.Models.sourcelink.json

@@ -3,20 +3,28 @@
   "WorkspaceRootPath": "E:\\C Training\\code\\TeaTimeDemo\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\irepository\\iorderdetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\irepository\\iorderdetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\teatimedemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\teatimedemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\repository\\irepository\\iorderdetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|solutionrelative:teatimedemo.dataaccess\\repository\\irepository\\iorderdetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E29B0C19-EB62-4CE3-927B-1AD30014B902}|TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo.dataaccess\\dbinitializer\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -29,10 +37,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|solutionrelative:teatimedemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5E431B5A-AAFD-D02E-9D8D-5989C4CD00E2}|TeaTimeDemo\\TeaTimeDemo.csproj|e:\\c training\\code\\teatimedemo\\teatimedemo\\areas\\identity\\pages\\account\\register.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -413,23 +417,28 @@
       "DocumentGroups": [
         {
           "DockedWidth": 330,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TeaTimeDemo",
+              "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\TeaTimeDemo.csproj",
+              "RelativeDocumentMoniker": "TeaTimeDemo\\TeaTimeDemo.csproj",
+              "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\TeaTimeDemo.csproj",
+              "RelativeToolTip": "TeaTimeDemo\\TeaTimeDemo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-15T12:45:58.873Z",
+              "OwnerCaption": "TeaTimeDemo"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "appsettings.Production.json",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\appsettings.Production.json",
               "RelativeDocumentMoniker": "TeaTimeDemo\\appsettings.Production.json",
@@ -443,7 +452,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "IOrderDetailRepository.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IOrderDetailRepository.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IOrderDetailRepository.cs",
@@ -452,25 +461,25 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T08:14:54.063Z",
-              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Program.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Program.cs",
               "ToolTip": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Program.cs",
               "RelativeToolTip": "TeaTimeDemo\\Program.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAAAE0AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACgAAAADAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-04T07:03:56.006Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 8,
               "Title": "launchSettings.json",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Properties\\launchSettings.json",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Properties\\launchSettings.json",
@@ -483,7 +492,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "appsettings.json",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\appsettings.json",
               "RelativeDocumentMoniker": "TeaTimeDemo\\appsettings.json",
@@ -492,11 +501,12 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-12-04T07:16:53.994Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "appsettings.Development.json",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\appsettings.Development.json",
               "RelativeDocumentMoniker": "TeaTimeDemo\\appsettings.Development.json",
@@ -505,11 +515,12 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-12-15T08:49:42.661Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "DbInitializer.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\DbInitializer\\DbInitializer.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\DbInitializer\\DbInitializer.cs",
@@ -522,7 +533,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "Register.cshtml.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Register.cshtml.cs",
@@ -535,7 +546,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "Register.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Register.cshtml",
@@ -548,7 +559,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "IDbInitializer.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\DbInitializer\\IDbInitializer.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\DbInitializer\\IDbInitializer.cs",
@@ -561,7 +572,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "OrderController.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Controllers\\OrderController.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Controllers\\OrderController.cs",
@@ -574,7 +585,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "StoreController.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Controllers\\StoreController.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Controllers\\StoreController.cs",
@@ -587,7 +598,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "ProductController.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Controllers\\ProductController.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Controllers\\ProductController.cs",
@@ -600,7 +611,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Customer\\Views\\Home\\Index.cshtml",
@@ -613,7 +624,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 17,
               "Title": "Details.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\Home\\Details.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Customer\\Views\\Home\\Details.cshtml",
@@ -626,7 +637,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Views\\Shared\\_Layout.cshtml",
@@ -639,7 +650,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "CategoryController.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Controllers\\CategoryController.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Controllers\\CategoryController.cs",
@@ -652,7 +663,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 18,
               "Title": "Privacy.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\Home\\Privacy.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Customer\\Views\\Home\\Privacy.cshtml",
@@ -665,7 +676,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 19,
               "Title": "CartController.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Controllers\\CartController.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Customer\\Controllers\\CartController.cs",
@@ -678,7 +689,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 20,
               "Title": "HomeController.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Customer\\Controllers\\HomeController.cs",
@@ -691,7 +702,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 22,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Delete.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Delete.cshtml",
@@ -704,7 +715,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 23,
               "Title": "order.js",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\wwwroot\\js\\order.js",
               "RelativeDocumentMoniker": "TeaTimeDemo\\wwwroot\\js\\order.js",
@@ -717,7 +728,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 24,
               "Title": "SD.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Utility\\SD.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.Utility\\SD.cs",
@@ -730,7 +741,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 32,
               "Title": "IUnitOfWork.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IUnitOfWork.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IUnitOfWork.cs",
@@ -743,7 +754,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 27,
               "Title": "product.js",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\wwwroot\\js\\product.js",
               "RelativeDocumentMoniker": "TeaTimeDemo\\wwwroot\\js\\product.js",
@@ -756,7 +767,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Order\\Index.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Order\\Index.cshtml",
@@ -769,7 +780,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 21,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Edit.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Edit.cshtml",
@@ -782,7 +793,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 29,
               "Title": "UnitOfWork.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\UnitOfWork.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\UnitOfWork.cs",
@@ -795,7 +806,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 26,
               "Title": "Details.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Order\\Details.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Order\\Details.cshtml",
@@ -808,7 +819,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 28,
               "Title": "OrderVM.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\ViewModels\\OrderVM.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.Models\\ViewModels\\OrderVM.cs",
@@ -821,7 +832,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 30,
               "Title": "OrderHeaderRepository.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\OrderHeaderRepository.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\OrderHeaderRepository.cs",
@@ -834,7 +845,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 31,
               "Title": "IOrderHeaderRepository.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IOrderHeaderRepository.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IOrderHeaderRepository.cs",
@@ -847,7 +858,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 34,
               "Title": "Summary.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\Cart\\Summary.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Customer\\Views\\Cart\\Summary.cshtml",
@@ -860,7 +871,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 33,
               "Title": "OrderConfirmation.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\Cart\\OrderConfirmation.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Customer\\Views\\Cart\\OrderConfirmation.cshtml",
@@ -873,7 +884,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 37,
               "Title": "OrderDetailRepository.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\OrderDetailRepository.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\OrderDetailRepository.cs",
@@ -886,7 +897,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 35,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\Cart\\Index.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Customer\\Views\\Cart\\Index.cshtml",
@@ -899,7 +910,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 36,
               "Title": "ShoppingCartVM.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\ViewModels\\ShoppingCartVM.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.Models\\ViewModels\\ShoppingCartVM.cs",
@@ -912,7 +923,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 38,
               "Title": "20261209135402_addOrderHeaderAndDetailToDb.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209135402_addOrderHeaderAndDetailToDb.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261209135402_addOrderHeaderAndDetailToDb.cs",
@@ -925,7 +936,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 41,
               "Title": "OrderHeader.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\OrderHeader.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.Models\\OrderHeader.cs",
@@ -938,7 +949,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 39,
               "Title": "OrderDetail.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\OrderDetail.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.Models\\OrderDetail.cs",
@@ -951,7 +962,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 45,
               "Title": "ProductVM.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\ViewModels\\ProductVM.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.Models\\ViewModels\\ProductVM.cs",
@@ -964,7 +975,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 44,
               "Title": "Product.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\Product.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.Models\\Product.cs",
@@ -977,7 +988,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 40,
               "Title": "ApplicationDbContext.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Data\\ApplicationDbContext.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Data\\ApplicationDbContext.cs",
@@ -990,7 +1001,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 43,
               "Title": "ShoppingCart.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\ShoppingCart.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.Models\\ShoppingCart.cs",
@@ -1003,7 +1014,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 42,
               "Title": "Store.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\Store.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.Models\\Store.cs",
@@ -1016,7 +1027,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 47,
               "Title": "Repository.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\Repository.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\Repository.cs",
@@ -1029,7 +1040,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 48,
               "Title": "_Notification.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Views\\Shared\\_Notification.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Views\\Shared\\_Notification.cshtml",
@@ -1042,7 +1053,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 46,
               "Title": "IRepository.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IRepository.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IRepository.cs",
@@ -1055,7 +1066,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 51,
               "Title": "IApplicationUserRepository.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IApplicationUserRepository.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IApplicationUserRepository.cs",
@@ -1068,7 +1079,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 49,
               "Title": "ApplicationUserRepository.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\ApplicationUserRepository.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\ApplicationUserRepository.cs",
@@ -1081,7 +1092,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
+              "DocumentIndex": 53,
               "Title": "IShoppingCartRepository.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IShoppingCartRepository.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IShoppingCartRepository.cs",
@@ -1094,7 +1105,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 54,
               "Title": "ShoppingCartRepository.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\ShoppingCartRepository.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\ShoppingCartRepository.cs",
@@ -1107,7 +1118,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
+              "DocumentIndex": 50,
               "Title": "CategoryRepository.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\CategoryRepository.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\CategoryRepository.cs",
@@ -1120,7 +1131,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 52,
               "Title": "ICategoryRepository.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\ICategoryRepository.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\ICategoryRepository.cs",
@@ -1133,7 +1144,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 99,
+              "DocumentIndex": 100,
               "Title": "20261209085521_addShoppingCartToDb.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209085521_addShoppingCartToDb.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261209085521_addShoppingCartToDb.cs",
@@ -1146,7 +1157,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 55,
               "Title": "ApplicationUser.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\ApplicationUser.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.Models\\ApplicationUser.cs",
@@ -1159,7 +1170,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 100,
+              "DocumentIndex": 101,
               "Title": "20261209072043_addStoreToUser.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209072043_addStoreToUser.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261209072043_addStoreToUser.cs",
@@ -1172,7 +1183,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 57,
               "Title": "Upsert.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Store\\Upsert.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Store\\Upsert.cshtml",
@@ -1185,7 +1196,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 59,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Store\\Delete.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Store\\Delete.cshtml",
@@ -1198,7 +1209,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 56,
               "Title": "store.js",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\wwwroot\\js\\store.js",
               "RelativeDocumentMoniker": "TeaTimeDemo\\wwwroot\\js\\store.js",
@@ -1211,7 +1222,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 58,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Store\\Index.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Store\\Index.cshtml",
@@ -1224,7 +1235,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 97,
+              "DocumentIndex": 98,
               "Title": "20261209064908_addStoreRecords.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209064908_addStoreRecords.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261209064908_addStoreRecords.cs",
@@ -1237,7 +1248,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 60,
               "Title": "StoreRepository.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\StoreRepository.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\StoreRepository.cs",
@@ -1250,7 +1261,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 62,
               "Title": "IStoreRepository.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IStoreRepository.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IStoreRepository.cs",
@@ -1263,7 +1274,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 61,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Product\\Index.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Product\\Index.cshtml",
@@ -1276,7 +1287,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 98,
+              "DocumentIndex": 99,
               "Title": "20261209054651_addStoreTable.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209054651_addStoreTable.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261209054651_addStoreTable.cs",
@@ -1289,7 +1300,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 62,
+              "DocumentIndex": 63,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_Layout.cshtml",
@@ -1302,7 +1313,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 64,
+              "DocumentIndex": 65,
               "Title": "20261209050446_UpdateNameToBeStringApplicationUser.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209050446_UpdateNameToBeStringApplicationUser.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261209050446_UpdateNameToBeStringApplicationUser.cs",
@@ -1315,7 +1326,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
+              "DocumentIndex": 64,
               "Title": "_ViewStart.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_ViewStart.cshtml",
@@ -1328,7 +1339,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
+              "DocumentIndex": 67,
               "Title": "20261204092442_ExtendIdentutyUser.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261204092442_ExtendIdentutyUser.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261204092442_ExtendIdentutyUser.cs",
@@ -1341,7 +1352,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 67,
+              "DocumentIndex": 68,
               "Title": "20261204082319_addIdentityTable.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261204082319_addIdentityTable.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261204082319_addIdentityTable.cs",
@@ -1354,7 +1365,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 65,
+              "DocumentIndex": 66,
               "Title": "20261209050446_UpdateNameToBeStringApplicationUser.Designer.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261209050446_UpdateNameToBeStringApplicationUser.Designer.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261209050446_UpdateNameToBeStringApplicationUser.Designer.cs",
@@ -1367,7 +1378,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 68,
+              "DocumentIndex": 69,
               "Title": "20261204091543_addIdentityTables.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261204091543_addIdentityTables.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261204091543_addIdentityTables.cs",
@@ -1380,7 +1391,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 69,
+              "DocumentIndex": 70,
               "Title": "20261128082035_AddCategoryToDbAndSeedTable.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261128082035_AddCategoryToDbAndSeedTable.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261128082035_AddCategoryToDbAndSeedTable.cs",
@@ -1393,7 +1404,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 72,
+              "DocumentIndex": 73,
               "Title": "Index.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Index.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Index.cshtml",
@@ -1406,7 +1417,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 71,
+              "DocumentIndex": 72,
               "Title": "TeaTimeDemo.DataAccess",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\TeaTimeDemo.DataAccess.csproj",
@@ -1419,7 +1430,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 70,
+              "DocumentIndex": 71,
               "Title": "ApplicationDbContextModelSnapshot.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\ApplicationDbContextModelSnapshot.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\ApplicationDbContextModelSnapshot.cs",
@@ -1432,7 +1443,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 73,
+              "DocumentIndex": 74,
               "Title": "AccessDenied.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\AccessDenied.cshtml",
@@ -1445,7 +1456,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 75,
+              "DocumentIndex": 76,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
@@ -1458,7 +1469,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 76,
+              "DocumentIndex": 77,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Views\\_ViewImports.cshtml",
@@ -1471,7 +1482,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 77,
+              "DocumentIndex": 78,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
@@ -1484,7 +1495,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 74,
+              "DocumentIndex": 75,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\_ViewImports.cshtml",
@@ -1497,7 +1508,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 78,
+              "DocumentIndex": 79,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Customer\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Customer\\Views\\_ViewImports.cshtml",
@@ -1510,7 +1521,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 79,
+              "DocumentIndex": 80,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_ViewImports.cshtml",
@@ -1523,7 +1534,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 80,
+              "DocumentIndex": 81,
               "Title": "_ViewStart.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\_ViewStart.cshtml",
@@ -1536,7 +1547,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 82,
+              "DocumentIndex": 83,
               "Title": "Create.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Create.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Category\\Create.cshtml",
@@ -1549,7 +1560,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 81,
+              "DocumentIndex": 82,
               "Title": "ApplicationUser.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Data\\ApplicationUser.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Data\\ApplicationUser.cs",
@@ -1562,7 +1573,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 83,
+              "DocumentIndex": 84,
               "Title": "_ManageNav.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
@@ -1575,7 +1586,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 85,
+              "DocumentIndex": 86,
               "Title": "Logout.cshtml.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
@@ -1588,7 +1599,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 84,
+              "DocumentIndex": 85,
               "Title": "EmailSender.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Utility\\EmailSender.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.Utility\\EmailSender.cs",
@@ -1601,7 +1612,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 86,
+              "DocumentIndex": 87,
               "Title": "Category.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\Category.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.Models\\Category.cs",
@@ -1614,7 +1625,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 87,
+              "DocumentIndex": 88,
               "Title": "ErrorViewModel.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.Models\\ErrorViewModel.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.Models\\ErrorViewModel.cs",
@@ -1627,7 +1638,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 88,
+              "DocumentIndex": 89,
               "Title": "ProductRepository.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\ProductRepository.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\ProductRepository.cs",
@@ -1640,7 +1651,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 89,
+              "DocumentIndex": 90,
               "Title": "IProductRepository.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Repository\\IRepository\\IProductRepository.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Repository\\IRepository\\IProductRepository.cs",
@@ -1653,7 +1664,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 90,
+              "DocumentIndex": 91,
               "Title": "20261202051259_addProductsToDb.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo.DataAccess\\Migrations\\20261202051259_addProductsToDb.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo.DataAccess\\Migrations\\20261202051259_addProductsToDb.cs",
@@ -1666,7 +1677,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 91,
+              "DocumentIndex": 92,
               "Title": "Category.cs",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Category.cs",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Category.cs",
@@ -1679,7 +1690,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 92,
+              "DocumentIndex": 93,
               "Title": "_ViewStart.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Views\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Views\\_ViewStart.cshtml",
@@ -1692,7 +1703,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 93,
+              "DocumentIndex": 94,
               "Title": "Error.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Views\\Shared\\Error.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Views\\Shared\\Error.cshtml",
@@ -1705,7 +1716,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 94,
+              "DocumentIndex": 95,
               "Title": "_LoginPartial.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Views\\Shared\\_LoginPartial.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Views\\Shared\\_LoginPartial.cshtml",
@@ -1718,7 +1729,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 95,
+              "DocumentIndex": 96,
               "Title": "Upsert.cshtml",
               "DocumentMoniker": "E:\\C Training\\code\\TeaTimeDemo\\TeaTimeDemo\\Areas\\Admin\\Views\\Product\\Upsert.cshtml",
               "RelativeDocumentMoniker": "TeaTimeDemo\\Areas\\Admin\\Views\\Product\\Upsert.cshtml",
@@ -1731,7 +1742,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 96,
+              "DocumentIndex": 97,
               "Title": "Details_cshtml.g.cs",
               "DocumentMoniker": "C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\ad0f0da2e59140a714673b51dde92a62753f395b638566d149232547e9b3cf53\\Details_cshtml.g.cs",
               "ToolTip": "C:\\Users\\User\\AppData\\Local\\Temp\\.vsdbgsrc\\ad0f0da2e59140a714673b51dde92a62753f395b638566d149232547e9b3cf53\\Details_cshtml.g.cs [Read Only]",

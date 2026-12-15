@@ -18,3 +18,4 @@ E:\C Training\code\TeaTimeDemo\TeaTimeDemo.DataAccess\obj\Debug\net8.0\refint\Te
 E:\C Training\code\TeaTimeDemo\TeaTimeDemo.DataAccess\obj\Debug\net8.0\TeaTimeDemo.DataAccess.pdb
 E:\C Training\code\TeaTimeDemo\TeaTimeDemo.DataAccess\obj\Debug\net8.0\TeaTimeDemo.DataAccess.genruntimeconfig.cache
 E:\C Training\code\TeaTimeDemo\TeaTimeDemo.DataAccess\obj\Debug\net8.0\ref\TeaTimeDemo.DataAccess.dll
+E:\C Training\code\TeaTimeDemo\TeaTimeDemo.DataAccess\obj\Debug\net8.0\TeaTimeDemo.DataAccess.sourcelink.json
